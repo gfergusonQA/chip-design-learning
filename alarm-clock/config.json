@@ -1,0 +1,8 @@
+{
+    "DESIGN_NAME": "alarm_clock",
+    "VERILOG_FILES": [
+        "dir::src/alarm_clock.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 10
+}

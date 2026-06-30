@@ -1,0 +1,6 @@
+{
+    "DESIGN_NAME": "calculator",
+    "VERILOG_FILES": [
+        "dir::src/calculator.v"
+    ]
+}
