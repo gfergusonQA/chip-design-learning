@@ -1,0 +1,52 @@
+                                                                       Cells by Function                                                                        
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Cell Function                                                                                                                   ┃ Count                      ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ sky130_fd_sc_hd__a211o                                                                                                          │ 3                          │
+│ sky130_fd_sc_hd__a211oi                                                                                                         │ 5                          │
+│ sky130_fd_sc_hd__a21bo                                                                                                          │ 9                          │
+│ sky130_fd_sc_hd__a21boi                                                                                                         │ 1                          │
+│ sky130_fd_sc_hd__a21o                                                                                                           │ 23                         │
+│ sky130_fd_sc_hd__a21oi                                                                                                          │ 20                         │
+│ sky130_fd_sc_hd__a22o                                                                                                           │ 10                         │
+│ sky130_fd_sc_hd__a22oi                                                                                                          │ 10                         │
+│ sky130_fd_sc_hd__a31o                                                                                                           │ 8                          │
+│ sky130_fd_sc_hd__a31oi                                                                                                          │ 1                          │
+│ sky130_fd_sc_hd__a41o                                                                                                           │ 2                          │
+│ sky130_fd_sc_hd__and2                                                                                                           │ 13                         │
+│ sky130_fd_sc_hd__and2b                                                                                                          │ 9                          │
+│ sky130_fd_sc_hd__and3                                                                                                           │ 14                         │
+│ sky130_fd_sc_hd__and3b                                                                                                          │ 2                          │
+│ sky130_fd_sc_hd__and4                                                                                                           │ 15                         │
+│ sky130_fd_sc_hd__and4bb                                                                                                         │ 1                          │
+│ sky130_fd_sc_hd__buf                                                                                                            │ 13                         │
+│ sky130_fd_sc_hd__clkbuf                                                                                                         │ 9                          │
+│ sky130_fd_sc_hd__clkdlybuf4s25                                                                                                  │ 46                         │
+│ sky130_fd_sc_hd__decap                                                                                                          │ 540                        │
+│ sky130_fd_sc_hd__dfxtp                                                                                                          │ 16                         │
+│ sky130_fd_sc_hd__dlygate4sd1                                                                                                    │ 1                          │
+│ sky130_fd_sc_hd__dlymetal6s2s                                                                                                   │ 5                          │
+│ sky130_fd_sc_hd__dlymetal6s4s                                                                                                   │ 1                          │
+│ sky130_fd_sc_hd__fill                                                                                                           │ 210                        │
+│ sky130_fd_sc_hd__inv                                                                                                            │ 7                          │
+│ sky130_fd_sc_hd__nand2                                                                                                          │ 24                         │
+│ sky130_fd_sc_hd__nand2b                                                                                                         │ 5                          │
+│ sky130_fd_sc_hd__nand3                                                                                                          │ 20                         │
+│ sky130_fd_sc_hd__nand4                                                                                                          │ 6                          │
+│ sky130_fd_sc_hd__nor2                                                                                                           │ 26                         │
+│ sky130_fd_sc_hd__nor3                                                                                                           │ 3                          │
+│ sky130_fd_sc_hd__o211a                                                                                                          │ 4                          │
+│ sky130_fd_sc_hd__o211ai                                                                                                         │ 2                          │
+│ sky130_fd_sc_hd__o21a                                                                                                           │ 7                          │
+│ sky130_fd_sc_hd__o21ai                                                                                                          │ 6                          │
+│ sky130_fd_sc_hd__o21ba                                                                                                          │ 1                          │
+│ sky130_fd_sc_hd__o21bai                                                                                                         │ 1                          │
+│ sky130_fd_sc_hd__o2bb2a                                                                                                         │ 1                          │
+│ sky130_fd_sc_hd__o31a                                                                                                           │ 1                          │
+│ sky130_fd_sc_hd__o41ai                                                                                                          │ 1                          │
+│ sky130_fd_sc_hd__or2                                                                                                            │ 12                         │
+│ sky130_fd_sc_hd__or3                                                                                                            │ 6                          │
+│ sky130_fd_sc_hd__tapvpwrvgnd                                                                                                    │ 96                         │
+│ sky130_fd_sc_hd__xnor2                                                                                                          │ 27                         │
+│ sky130_fd_sc_hd__xor2                                                                                                           │ 11                         │
+└─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────────┘

@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/Users/gina/GitHub/chip-design-learning/systolic-array/runs/RUN_2026-07-09_15-02-14/tmp/f4f6f325885a4b038c3c4a2f5a9205c9.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/Users/gina/GitHub/chip-design-learning/systolic-array/runs/RUN_2026-07-09_15-02-14/tmp/f4f6f325885a4b038c3c4a2f5a9205c9.bb.v"

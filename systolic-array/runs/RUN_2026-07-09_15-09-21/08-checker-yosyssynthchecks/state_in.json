@@ -1,0 +1,14 @@
+{
+    "json_h": "/Users/gina/GitHub/chip-design-learning/systolic-array/runs/RUN_2026-07-09_15-09-21/05-yosys-jsonheader/systolic_array.h.json",
+    "nl": "/Users/gina/GitHub/chip-design-learning/systolic-array/runs/RUN_2026-07-09_15-09-21/06-yosys-synthesis/systolic_array.nl.v",
+    "metrics": {
+        "design__lint_error__count": 0,
+        "design__lint_timing_construct__count": 0,
+        "design__lint_warning__count": 0,
+        "design__inferred_latch__count": 0,
+        "design__instance__count": 333,
+        "design__instance__area": 3369.4816,
+        "design__instance_unmapped__count": 0,
+        "synthesis__check_error__count": 0
+    }
+}

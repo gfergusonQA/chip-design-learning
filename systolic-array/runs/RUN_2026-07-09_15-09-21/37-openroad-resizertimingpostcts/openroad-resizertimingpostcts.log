@@ -1,0 +1,101 @@
+Reading timing models for corner max_tt_025C_1v80…
+Reading timing library for the 'max_tt_025C_1v80' corner at '/Users/gina/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing models for corner min_ss_100C_1v60…
+Reading timing library for the 'min_ss_100C_1v60' corner at '/Users/gina/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/Users/gina/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+[WARNING STA-1140] /Users/gina/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing models for corner max_ff_n40C_1v95…
+Reading timing library for the 'max_ff_n40C_1v95' corner at '/Users/gina/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/Users/gina/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+[WARNING STA-1140] /Users/gina/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading timing models for corner max_ss_100C_1v60…
+Reading timing library for the 'max_ss_100C_1v60' corner at '/Users/gina/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+[WARNING STA-1140] /Users/gina/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing models for corner min_tt_025C_1v80…
+Reading timing library for the 'min_tt_025C_1v80' corner at '/Users/gina/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+[WARNING STA-1140] /Users/gina/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib line 1, library sky130_fd_sc_hd__tt_025C_1v80 already exists.
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/Users/gina/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+[WARNING STA-1140] /Users/gina/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib line 1, library sky130_fd_sc_hd__ss_100C_1v60 already exists.
+Reading timing models for corner min_ff_n40C_1v95…
+Reading timing library for the 'min_ff_n40C_1v95' corner at '/Users/gina/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+[WARNING STA-1140] /Users/gina/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib line 1, library sky130_fd_sc_hd__ff_n40C_1v95 already exists.
+Reading OpenROAD database at '/Users/gina/GitHub/chip-design-learning/systolic-array/runs/RUN_2026-07-09_15-09-21/35-openroad-cts/systolic_array.odb'…
+Reading design constraints file at '/nix/store/2nwh5dbd0ybng8p6zy8zyrrm7d8sdbhy-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 2
+[INFO] Setting input delay to: 2
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5%
++ repair_timing -verbose -setup -setup_margin 0.05000000000000000277555756156289135105907917022705078125 -max_buffer_percent 50
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 10 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 10 out of 10 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   TNS      |  Viol  | Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            | Endpts | Endpt
+--------------------------------------------------------------------------------------------------------------
+        0 |       0 |       0 |        0 |      0 |     0 |    +0.0% |   -2.594 |      -18.3 |     10 | _643_/D
+       10 |       1 |       8 |        0 |      0 |     0 |    -0.3% |   -1.835 |      -11.3 |     10 | _643_/D
+       20 |       1 |      18 |        0 |      0 |     0 |    -0.4% |   -1.516 |       -8.8 |     10 | _643_/D
+       30 |       1 |      28 |        0 |      0 |     0 |    +0.2% |   -0.972 |       -5.2 |     10 | _643_/D
+       40 |       1 |      38 |        0 |      0 |     0 |    -0.0% |   -0.871 |       -4.4 |     10 | _644_/D
+       50 |       1 |      48 |        0 |      0 |     0 |    +0.2% |   -0.838 |       -3.4 |     10 | _644_/D
+       60 |       1 |      58 |        0 |      0 |     0 |    -0.4% |   -0.608 |       -2.2 |     10 | _644_/D
+       70 |       2 |      65 |        3 |      0 |     1 |    -0.6% |   -0.346 |       -1.0 |     10 | _643_/D
+       80 |       2 |      73 |        5 |      0 |     1 |    +0.1% |   -0.155 |       -0.4 |     10 | _643_/D
+       90 |       2 |      81 |        8 |      0 |     1 |    +0.7% |   -0.013 |       -0.0 |      9 | _644_/D
+       90 |       2 |      81 |        8 |      0 |     1 |    +0.7% |   -0.013 |       -0.0 |      8 | _644_/D
+       92 |       2 |      82 |        8 |      0 |     1 |    +0.8% |   -0.013 |       -0.0 |      6 | _644_/D
+       93 |       2 |      82 |        8 |      0 |     1 |    +0.8% |   -0.013 |       -0.0 |      5 | _644_/D
+       94 |       2 |      82 |        8 |      0 |     1 |    +0.8% |   -0.013 |       -0.0 |      4 | _644_/D
+       98 |       2 |      84 |        8 |      0 |     2 |    +0.9% |    0.061 |        0.0 |      2 | _643_/D
+       99 |       2 |      84 |        8 |      0 |     2 |    +0.9% |    0.061 |        0.0 |      1 | _643_/D
+      100 |       2 |      84 |        8 |      0 |     2 |    +0.9% |    0.061 |        0.0 |      1 | _643_/D
+      100 |       2 |      84 |        8 |      0 |     2 |    +0.9% |    0.061 |        0.0 |      0 | _643_/D
+      101 |       2 |      84 |        8 |      0 |     2 |    +0.9% |    0.061 |        0.0 |      0 | _643_/D
+      102 |       2 |      84 |        8 |      0 |     2 |    +0.9% |    0.061 |        0.0 |      0 | _643_/D
+      103 |       2 |      84 |        8 |      0 |     2 |    +0.9% |    0.061 |        0.0 |      0 | _643_/D
+    final |       2 |      84 |        8 |      0 |     2 |    +0.9% |    0.061 |        0.0 |      0 | _643_/D
+--------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0059] Removed 2 buffers.
+[INFO RSZ-0040] Inserted 8 buffers.
+[INFO RSZ-0051] Resized 84 instances: 84 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 2 instances.
++ repair_timing -verbose -hold -setup_margin 0.05000000000000000277555756156289135105907917022705078125 -hold_margin 0.1000000000000000055511151231257827021181583404541015625 -max_buffer_percent 50
+[INFO RSZ-0033] No hold violations found.
++ detailed_placement -max_displacement  500 100 
+Placement Analysis
+---------------------------------
+total displacement        104.5 u
+average displacement        0.2 u
+max displacement            6.2 u
+original HPWL            6759.7 u
+legalized HPWL           7066.7 u
+delta HPWL                    5 %
+
+[INFO DPL-0020] Mirrored 134 instances
+[INFO DPL-0021] HPWL before            7066.7 u
+[INFO DPL-0022] HPWL after             6845.2 u
+[INFO DPL-0023] HPWL delta               -3.1 %
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 32 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                                60     225.22
+  Tap cell                                 96     120.12
+  Clock buffer                              3      75.07
+  Timing Repair Buffer                     72     663.14
+  Inverter                                  7      26.28
+  Sequential cell                          16     340.33
+  Multi-Input combinational cell          310    3029.16
+  Total                                   564    4479.30
+Writing OpenROAD database to '/Users/gina/GitHub/chip-design-learning/systolic-array/runs/RUN_2026-07-09_15-09-21/37-openroad-resizertimingpostcts/systolic_array.odb'…
+Writing netlist to '/Users/gina/GitHub/chip-design-learning/systolic-array/runs/RUN_2026-07-09_15-09-21/37-openroad-resizertimingpostcts/systolic_array.nl.v'…
+Writing powered netlist to '/Users/gina/GitHub/chip-design-learning/systolic-array/runs/RUN_2026-07-09_15-09-21/37-openroad-resizertimingpostcts/systolic_array.pnl.v'…
+Writing layout to '/Users/gina/GitHub/chip-design-learning/systolic-array/runs/RUN_2026-07-09_15-09-21/37-openroad-resizertimingpostcts/systolic_array.def'…
+Writing timing constraints to '/Users/gina/GitHub/chip-design-learning/systolic-array/runs/RUN_2026-07-09_15-09-21/37-openroad-resizertimingpostcts/systolic_array.sdc'…
