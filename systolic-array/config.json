@@ -1,0 +1,6 @@
+{
+    "DESIGN_NAME": "systolic_array",
+    "VERILOG_FILES": ["src/systolic_array.v"],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 10
+}
