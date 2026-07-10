@@ -1,5 +1,5 @@
 {
-    "DESIGN_NAME": "systolic_array",
+    "DESIGN_NAME": "clocked_hardware_multiplier",
     "VERILOG_FILES": ["src/top_module.v"],
     "CLOCK_PORT": "clk",
     "CLOCK_PERIOD": 10

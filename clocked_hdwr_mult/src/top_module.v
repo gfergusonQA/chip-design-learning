@@ -1,4 +1,4 @@
-module systolic_array(
+module clocked_hardware_multiplier(
     input wire clk,
     input wire rst,
     input wire [7:0] a,
